@@ -1,0 +1,8 @@
+[
+  {
+    "name": "voiceblacklist",
+    "description": "Mutes, deafens and disconnects the people you pick whenever they join voice in that server",
+    "platform": "desktop",
+    "url": "voiceblacklist.js"
+  }
+]
