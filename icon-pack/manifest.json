@@ -1,0 +1,10 @@
+{
+  "name": "9at",
+  "description": "Icons for voiceblacklist and pullusers",
+  "author": "9at & Claude",
+  "version": "1.0.0",
+  "icons": {
+    "VoiceX": "voice_blacklist.svg",
+    "UserArrowDiagonalBottomRight": "pull_user.svg"
+  }
+}

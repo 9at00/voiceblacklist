@@ -1,5 +1,5 @@
 // @description Mutes, deafens and disconnects the people you pick whenever they join voice in that server / يعطي ميوت ودفن ودسكونكت للي تختارهم إذا دخلوا روم صوتي في السيرفر
-// @version 1.0.0
+// @version 1.0.1
 // @author 9at & Claude
 // @permissions gateway gateway-send discord-read discord-write
 // @platform desktop
@@ -8,6 +8,8 @@
 (() => {
   const LIMIT = 10; // requests allowed per WINDOW, over everyone on the list
   const WINDOW = 30000;
+  // Drawn as this plugin's own icon with the 9at icon pack on, and as Discord's without it
+  const ICON = "res://ic_mana_voice_x";
 
   const TEXT = {
     ar: {
@@ -352,6 +354,7 @@
       phoenix.ui.addMenuAction?.({
         target: "user",
         label: addLabel,
+        icon: ICON,
         danger: true,
         visible: (ctx) => ctx.id !== phoenix.here().userId && !entriesOf(ctx).length,
         onPress: async (ctx) => {
@@ -362,12 +365,14 @@
       phoenix.ui.addMenuAction?.({
         target: "user",
         label: removeLabel,
+        icon: ICON,
         visible: (ctx) => entriesOf(ctx).length > 0,
         onPress: (ctx) => entriesOf(ctx).forEach(remove),
       }),
       phoenix.ui.addMenuAction?.({
         target: "channel",
         label: openLabel,
+        icon: ICON,
         place: { side: "after", row: "copy-link" },
         // Without the cache, better on every channel than on none
         visible: (ctx) => !voiceChannels.size || voiceChannels.has(ctx.id),

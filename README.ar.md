@@ -48,6 +48,20 @@ https://raw.githubusercontent.com/9at00/voiceblacklist/main/external.json
 | دفن | مفعّل | يحتاج Deafen Members |
 | دسكونكت | مفعّل | يحتاج Move Members |
 
+## الأيقونات (اختياري)
+
+الأزرار تطلع بأيقونة الإضافة الخاصة إذا فعّلت حزمة **9at**. من إعدادات الثيمات في Sunbird، تحت **Icon packs**، استورد هذا الرابط:
+
+</div>
+
+```
+https://raw.githubusercontent.com/9at00/voiceblacklist/main/icon-pack/manifest.json
+```
+
+<div dir="rtl">
+
+الحزمة تبدّل أيقونتين من ديسكورد، `VoiceX` و `UserArrowDiagonalBottomRight`، في كل مكان يستخدمهم. وبدونها تطلع أيقونات ديسكورد العادية.
+
 ## الحدود
 
 - ديسكورد يتحقق من الصلاحيات، وما تقدر على اللي رتبته أعلى منك.

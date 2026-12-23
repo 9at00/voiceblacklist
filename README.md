@@ -40,6 +40,16 @@ Requires Sunbird `2026.12.21` or newer.
 | Server deafen | On | Needs Deafen Members |
 | Disconnect | On | Needs Move Members |
 
+## Icons (optional)
+
+The menu rows use the plugin's own icon when the **9at** icon pack is on. In Sunbird's theme settings, under **Icon packs**, import this link:
+
+```
+https://raw.githubusercontent.com/9at00/voiceblacklist/main/icon-pack/manifest.json
+```
+
+The pack redraws two of Discord's icons, `VoiceX` and `UserArrowDiagonalBottomRight`, wherever Discord uses them. Without it, the rows show Discord's own icons.
+
 ## Limits
 
 - Discord's servers enforce permissions, and you cannot act on people ranked above you.
