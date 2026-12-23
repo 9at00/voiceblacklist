@@ -1,5 +1,5 @@
 // @description Mutes, deafens and disconnects the people you pick whenever they join voice in that server / يعطي ميوت ودفن ودسكونكت للي تختارهم إذا دخلوا روم صوتي في السيرفر
-// @version 1.0.1
+// @version 1.0.2
 // @author 9at & Claude
 // @permissions gateway gateway-send discord-read discord-write
 // @platform desktop
@@ -341,7 +341,7 @@
   // The menu doesn't say what kind of channel it is on, so read them from Discord's cache
   async function loadChannels() {
     const found = await phoenix.stores.sql(
-      "SELECT substr(k, instr(k, ':') + 1) AS id FROM channels WHERE json_extract(CAST(v AS TEXT), '$.type') IN (2, 13)");
+      "SELECT ltrim(substr(k, instr(k, ':') + 1), '0') AS id FROM channels WHERE json_extract(CAST(v AS TEXT), '$.type') IN (2, 13)");
     for (const { id } of found) voiceChannels.add(String(id));
   }
   const refreshChannels = () => loadChannels().catch((err) => note("channels:", err?.message ?? err));
